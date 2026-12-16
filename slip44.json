@@ -4487,12 +4487,6 @@
     "symbol": "TBI",
     "name": "TBicloud"
   },
-  "760": {
-    "index": "760",
-    "hex": "0x800002f8",
-    "symbol": "FGC",
-    "name": "Figcoin"
-  },
   "762": {
     "index": "762",
     "hex": "0x800002fa",
@@ -4504,6 +4498,12 @@
     "hex": "0x800002fd",
     "symbol": "TGN",
     "name": "Tagion"
+  },
+  "766": {
+    "index": "766",
+    "hex": "0x800002fe",
+    "symbol": "QBT",
+    "name": "QuantaBit"
   },
   "767": {
     "index": "767",
@@ -5519,11 +5519,41 @@
     "symbol": "XYNC",
     "name": "Xync Network"
   },
+  "1031": {
+    "index": "1031",
+    "hex": "0x80000407",
+    "symbol": "NPT",
+    "name": "Neptune"
+  },
   "1032": {
     "index": "1032",
     "hex": "0x80000408",
     "symbol": "BTCR",
     "name": "BTCR"
+  },
+  "1033": {
+    "index": "1033",
+    "hex": "0x80000409",
+    "symbol": "OAG",
+    "name": "Orange"
+  },
+  "1034": {
+    "index": "1034",
+    "hex": "0x8000040a",
+    "symbol": "ROOT",
+    "name": "IceRoot"
+  },
+  "1035": {
+    "index": "1035",
+    "hex": "0x8000040b",
+    "symbol": "AOK",
+    "name": "AokChain"
+  },
+  "1036": {
+    "index": "1036",
+    "hex": "0x8000040c",
+    "symbol": "NEMB",
+    "name": "Nember"
   },
   "1042": {
     "index": "1042",
@@ -5536,6 +5566,12 @@
     "hex": "0x8000044c",
     "symbol": "CROSS",
     "name": "Cross Chain"
+  },
+  "1105": {
+    "index": "1105",
+    "hex": "0x80000451",
+    "symbol": "KDG",
+    "name": "KnowDoGraph"
   },
   "1110": {
     "index": "1110",
@@ -5939,6 +5975,12 @@
     "symbol": "LIF",
     "name": "Lifcoin"
   },
+  "1867": {
+    "index": "1867",
+    "hex": "0x8000074b",
+    "symbol": "NORTH",
+    "name": "TrueNorth"
+  },
   "1888": {
     "index": "1888",
     "hex": "0x80000760",
@@ -6323,6 +6365,12 @@
     "symbol": "CWEB",
     "name": "Coinweb"
   },
+  "2223": {
+    "index": "2223",
+    "hex": "0x800008af",
+    "symbol": "TRI",
+    "name": "Triangles"
+  },
   "2285": {
     "index": "2285",
     "hex": "0x800008ed",
@@ -6401,6 +6449,12 @@
     "symbol": "AIPG",
     "name": "AIPowerGrid"
   },
+  "2702": {
+    "index": "2702",
+    "hex": "0x80000a8e",
+    "symbol": "BVT",
+    "name": "BitVault"
+  },
   "2718": {
     "index": "2718",
     "hex": "0x80000a9e",
@@ -6425,11 +6479,23 @@
     "symbol": "BND",
     "name": "Blocknode"
   },
+  "2992": {
+    "index": "2992",
+    "hex": "0x80000bb0",
+    "symbol": "MAYA",
+    "name": "Maya2C"
+  },
   "3000": {
     "index": "3000",
     "hex": "0x80000bb8",
     "symbol": "SM",
     "name": "Stealth Message"
+  },
+  "3001": {
+    "index": "3001",
+    "hex": "0x80000bb9",
+    "symbol": "KAT",
+    "name": "Killah Audio Tools"
   },
   "3003": {
     "index": "3003",
@@ -6496,6 +6562,12 @@
     "hex": "0x80000cd2",
     "symbol": "IRYS",
     "name": "Irys"
+  },
+  "3327": {
+    "index": "3327",
+    "hex": "0x80000cff",
+    "symbol": "FDCX",
+    "name": "FearDC"
   },
   "3333": {
     "index": "3333",
@@ -6634,6 +6706,12 @@
     "hex": "0x800010f7",
     "symbol": "XYM",
     "name": "Symbol"
+  },
+  "4400": {
+    "index": "4400",
+    "hex": "0x80001130",
+    "symbol": "FLUM",
+    "name": "Fluentum"
   },
   "4444": {
     "index": "4444",
@@ -6911,6 +6989,12 @@
     "symbol": "ADIL",
     "name": "ADIL Chain"
   },
+  "7770": {
+    "index": "7770",
+    "hex": "0x80001e5a",
+    "symbol": "PTG",
+    "name": "Portgiga"
+  },
   "7777": {
     "index": "7777",
     "hex": "0x80001e61",
@@ -6952,6 +7036,12 @@
     "hex": "0x80001fc0",
     "symbol": "ECR",
     "name": "eCurrency"
+  },
+  "8168": {
+    "index": "8168",
+    "hex": "0x80001fe8",
+    "symbol": "VVC",
+    "name": "Vivuscoin"
   },
   "8181": {
     "index": "8181",
@@ -7007,6 +7097,12 @@
     "symbol": "",
     "name": "Base"
   },
+  "8478": {
+    "index": "8478",
+    "hex": "0x8000211e",
+    "symbol": "THRU",
+    "name": "Thru"
+  },
   "8680": {
     "index": "8680",
     "hex": "0x800021e8",
@@ -7018,6 +7114,12 @@
     "hex": "0x8000221c",
     "symbol": "BLN",
     "name": "Bullions"
+  },
+  "8733": {
+    "index": "8733",
+    "hex": "0x8000221d",
+    "symbol": "ZMR",
+    "name": "Zecnero"
   },
   "8738": {
     "index": "8738",
@@ -7127,6 +7229,12 @@
     "symbol": "SATOX",
     "name": "Satoxcoin"
   },
+  "9008": {
+    "index": "9008",
+    "hex": "0x80002330",
+    "symbol": "STRATO",
+    "name": "STRATO"
+  },
   "9138": {
     "index": "9138",
     "hex": "0x800023b2",
@@ -7181,6 +7289,12 @@
     "symbol": "OSMI",
     "name": "Osmium"
   },
+  "9981": {
+    "index": "9981",
+    "hex": "0x800026fd",
+    "symbol": "YTN",
+    "name": "Yenten"
+  },
   "9999": {
     "index": "9999",
     "hex": "0x8000270f",
@@ -7198,6 +7312,12 @@
     "hex": "0x80002711",
     "symbol": "SPACE",
     "name": "Space"
+  },
+  "10002": {
+    "index": "10002",
+    "hex": "0x80002712",
+    "symbol": "UNFT",
+    "name": "UNFTChain"
   },
   "10007": {
     "index": "10007",
@@ -7282,6 +7402,12 @@
     "hex": "0x80003232",
     "symbol": "ANLOG",
     "name": "Analog Timechain"
+  },
+  "13013": {
+    "index": "13013",
+    "hex": "0x800032d5",
+    "symbol": "BOB",
+    "name": "Dobbscoin"
   },
   "13107": {
     "index": "13107",
@@ -7415,6 +7541,12 @@
     "symbol": "PWR",
     "name": "PWRcoin"
   },
+  "22597": {
+    "index": "22597",
+    "hex": "0x80005845",
+    "symbol": "XE",
+    "name": "XE"
+  },
   "23000": {
     "index": "23000",
     "hex": "0x800059d8",
@@ -7450,6 +7582,12 @@
     "hex": "0x80007227",
     "symbol": "NEXA",
     "name": "Nexa"
+  },
+  "29888": {
+    "index": "29888",
+    "hex": "0x800074c0",
+    "symbol": "QVE",
+    "name": "QVE"
   },
   "31102": {
     "index": "31102",
@@ -7583,6 +7721,12 @@
     "symbol": "SMN",
     "name": "SELEMAN"
   },
+  "74617": {
+    "index": "74617",
+    "hex": "0x80012379",
+    "symbol": "TAC",
+    "name": "Tacit"
+  },
   "77777": {
     "index": "77777",
     "hex": "0x80012fd1",
@@ -7670,7 +7814,7 @@
   "189189": {
     "index": "189189",
     "hex": "0x8002e305",
-    "symbol": "QUAN",
+    "symbol": "QTC",
     "name": "Quantus Network"
   },
   "190301": {
@@ -8164,6 +8308,12 @@
     "hex": "0xd04f4358",
     "symbol": "BTCX",
     "name": "Bitcoin-PoCX"
+  },
+  "1397511495": {
+    "index": "1397511495",
+    "hex": "0xd34c5547",
+    "symbol": "SLUG",
+    "name": "SLUG"
   },
   "1414421071": {
     "index": "1414421071",
