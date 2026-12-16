@@ -9,12 +9,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [4.6.0]
 
-### Uncategorized
+### Changed
 
 - Update with latest data as of 2026-12-16 ([#210](https://github.com/MetaMask/slip44/pull/210))
-- chore: Bump `allow-scripts` ([#209](https://github.com/MetaMask/slip44/pull/209))
-- Update with latest data as of 2026-09-02 ([#207](https://github.com/MetaMask/slip44/pull/207))
-- Update with latest data as of 2026-08-02 ([#206](https://github.com/MetaMask/slip44/pull/206))
 
 ## [4.5.0]
 
