@@ -25,7 +25,7 @@ for (const line of slip44Content.split('\n')) {
     }
 
     // Ignore reserved entries
-    if (symbol === '---' && name === 'reserved') {
+    if (name === '*reserved*') {
       continue;
     }
 
